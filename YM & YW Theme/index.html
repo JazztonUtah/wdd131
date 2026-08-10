@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>YM & YW Theme Practice</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <section id="choice-screen" class="choice-screen" aria-label="Choose a theme">
+        <header class="choice-header">
+          <p class="eyebrow">Theme Memorization</p>
+          <h1>YM &amp; YW Themes</h1>
+          <p class="tagline">
+            Choose a theme, then use Next to hide a few more words each round.
+          </p>
+        </header>
+
+        <div class="choice-grid">
+          <button
+            type="button"
+            class="choice-card yw"
+            data-theme="yw"
+            aria-label="Practice Young Women theme"
+          >
+            <span class="choice-label">Young Women</span>
+            <span class="choice-sub">YW Theme</span>
+          </button>
+
+          <button
+            type="button"
+            class="choice-card ym"
+            data-theme="ym"
+            aria-label="Practice Young Men theme"
+          >
+            <span class="choice-label">Young Men</span>
+            <span class="choice-sub">YM Theme</span>
+          </button>
+        </div>
+      </section>
+
+      <section
+        id="practice-screen"
+        class="practice-screen hidden"
+        aria-label="Practice theme"
+      >
+        <div class="poster-frame">
+          <div class="poster-panel">
+            <div class="practice-top">
+              <button type="button" id="back-btn" class="text-btn back-btn">
+                ← Choose theme
+              </button>
+              <p id="round-label" class="round-label">Round 1 of 10</p>
+            </div>
+
+            <div class="ornament ornament-top" aria-hidden="true">
+              <svg class="flower-mark" viewBox="0 0 40 40" width="36" height="36">
+                <g fill="none">
+                  <path
+                    d="M20 8c2.2 3.2 2.4 6.4 0 9.2-2.2-2.8-2.2-6 0-9.2Z"
+                    fill="#f08a5c"
+                  />
+                  <path
+                    d="M29 13.5c-1.1 3.7-3.4 5.9-6.8 6.3 1.8-3.2 4.2-5.2 6.8-6.3Z"
+                    fill="#f08a5c"
+                  />
+                  <path
+                    d="M29 26.5c-3.2-.7-5.8-2.7-7-5.9 3.5.8 5.9 2.9 7 5.9Z"
+                    fill="#f08a5c"
+                  />
+                  <path
+                    d="M11 26.5c1.1-3 3.5-5.1 7-5.9-1.2 3.2-3.8 5.2-7 5.9Z"
+                    fill="#f08a5c"
+                  />
+                  <path
+                    d="M11 13.5c2.6 1.1 5 3.1 6.8 6.3-3.4-.4-5.7-2.6-6.8-6.3Z"
+                    fill="#f08a5c"
+                  />
+                  <circle cx="20" cy="20" r="4.2" fill="#e65a79" />
+                  <path d="M20 24.5v8" stroke="#7aa84a" stroke-width="2" />
+                  <path
+                    d="M20 30c-3 0-4.5 1.4-5 3.2 2.2-.2 4-.9 5-3.2Z"
+                    fill="#7aa84a"
+                  />
+                  <path
+                    d="M20 30c3 0 4.5 1.4 5 3.2-2.2-.2-4-.9-5-3.2Z"
+                    fill="#7aa84a"
+                  />
+                </g>
+              </svg>
+              <svg class="diamond-mark" viewBox="0 0 140 16" width="140" height="16">
+                <line x1="0" y1="8" x2="58" y2="8" stroke="#bdbdbd" stroke-width="1" />
+                <line x1="82" y1="8" x2="140" y2="8" stroke="#bdbdbd" stroke-width="1" />
+                <rect
+                  x="64"
+                  y="2"
+                  width="12"
+                  height="12"
+                  fill="#1ca0b8"
+                  transform="rotate(45 70 8)"
+                />
+              </svg>
+            </div>
+
+            <div
+              id="theme-text"
+              class="theme-text"
+              role="status"
+              aria-live="polite"
+            ></div>
+
+            <div class="ornament ornament-bottom" aria-hidden="true">
+              <svg class="flower-mark" viewBox="0 0 40 40" width="36" height="36">
+                <g fill="none">
+                  <path
+                    d="M20 8c2.2 3.2 2.4 6.4 0 9.2-2.2-2.8-2.2-6 0-9.2Z"
+                    fill="#f08a5c"
+                  />
+                  <path
+                    d="M29 13.5c-1.1 3.7-3.4 5.9-6.8 6.3 1.8-3.2 4.2-5.2 6.8-6.3Z"
+                    fill="#f08a5c"
+                  />
+                  <path
+                    d="M29 26.5c-3.2-.7-5.8-2.7-7-5.9 3.5.8 5.9 2.9 7 5.9Z"
+                    fill="#f08a5c"
+                  />
+                  <path
+                    d="M11 26.5c1.1-3 3.5-5.1 7-5.9-1.2 3.2-3.8 5.2-7 5.9Z"
+                    fill="#f08a5c"
+                  />
+                  <path
+                    d="M11 13.5c2.6 1.1 5 3.1 6.8 6.3-3.4-.4-5.7-2.6-6.8-6.3Z"
+                    fill="#f08a5c"
+                  />
+                  <circle cx="20" cy="20" r="4.2" fill="#e65a79" />
+                  <path d="M20 24.5v8" stroke="#7aa84a" stroke-width="2" />
+                  <path
+                    d="M20 30c-3 0-4.5 1.4-5 3.2 2.2-.2 4-.9 5-3.2Z"
+                    fill="#7aa84a"
+                  />
+                  <path
+                    d="M20 30c3 0 4.5 1.4 5 3.2-2.2-.2-4-.9-5-3.2Z"
+                    fill="#7aa84a"
+                  />
+                </g>
+              </svg>
+              <svg class="diamond-mark" viewBox="0 0 140 16" width="140" height="16">
+                <line x1="0" y1="8" x2="58" y2="8" stroke="#bdbdbd" stroke-width="1" />
+                <line x1="82" y1="8" x2="140" y2="8" stroke="#bdbdbd" stroke-width="1" />
+                <rect
+                  x="64"
+                  y="2"
+                  width="12"
+                  height="12"
+                  fill="#1ca0b8"
+                  transform="rotate(45 70 8)"
+                />
+              </svg>
+            </div>
+
+            <div class="practice-bar">
+              <div class="progress" aria-hidden="true">
+                <div id="progress-bar" class="progress-bar"></div>
+              </div>
+
+              <button type="button" id="next-btn" class="next-btn">Next</button>
+              <button type="button" id="restart-btn" class="text-btn restart hidden">
+                Practice again
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
