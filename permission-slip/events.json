@@ -1,54 +1,15 @@
 [
   {
-    "id": "evt_1780348356890_lukhyk9",
-    "eventName": "Primary Day Camp",
-    "eventDescription": "Old pinery includes slip n slide, obstacle course, archery and other camping activities and games.",
-    "ward": "Santaquin 10th Ward",
-    "stake": "Santaquin East Stake",
-    "leaderName": "Michelle Stevens",
-    "leaderPhone": "8017355735",
-    "leaderEmail": "mwstevens83@gmail.com",
-    "eventDateType": "single",
-    "dateStart": "2026-06-16",
-    "dateEnd": "2026-06-16"
-  },
-  {
-    "id": "evt_1780349423083_1m43bfc",
-    "eventName": "YM High Adventure",
-    "eventDescription": "High Adventure consists of staying in yurts up pole canyon. Archery, shooting and other camping activities.",
-    "ward": "Santaquin 10th Ward",
-    "stake": "Santaquin East Stake",
-    "leaderName": "Bishop Ybarra",
-    "leaderPhone": "801 710 0786",
-    "leaderEmail": "dano@danoybarra.com",
-    "eventDateType": "multiple",
-    "dateStart": "2026-06-22",
-    "dateEnd": "2026-06-26"
-  },
-  {
-    "id": "evt_jul30_2026",
-    "eventName": "Activity Days Pool Party",
-    "eventDescription": "Activity Days Pool Party consists of swimming and games at the pool.",
-    "ward": "Santaquin 10th Ward",
-    "stake": "Santaquin East Stake",
-    "leaderName": "Kristen Jolie",
-    "leaderPhone": "503 888 5053",
-    "leaderEmail": "krystenjolie@yahoo.com",
-    "eventDateType": "single",
-    "dateStart": "2026-08-13",
-    "dateEnd": "2026-08-13"
-  },
-  {
     "id": "evt_Aug04_2026",
-    "eventName": "YW Pool Party",
-    "eventDescription": "YW Pool Party consists of swimming and games at the pool.",
+    "eventName": "Combined Youth BBQ and Pool party",
+    "eventDescription": "Combined Youth BBQ and Pool party consists of eating BBQ food, swimming, and games at the pool.",
     "ward": "Santaquin 10th Ward",
     "stake": "Santaquin East Stake",
     "leaderName": "Sister Richardson",
     "leaderPhone": "801 851 0641",
     "leaderEmail": "beccasue.rich@gmail.com",
     "eventDateType": "single",
-    "dateStart": "2026-08-04",
-    "dateEnd": "2026-08-04"
+    "dateStart": "2026-09-15",
+    "dateEnd": "2026-09-15"
   }
 ]
