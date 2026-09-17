@@ -11,5 +11,31 @@
     "eventDateType": "single",
     "dateStart": "2026-09-15",
     "dateEnd": "2026-09-15"
+  },
+  {
+    "id": "evt_Sep22_2026_yw",
+    "eventName": "YW Archery",
+    "eventDescription": "Archery at the Batemans house will include safely learning to fire and retrieve bow and arrows. We will also be having Italian sodas.",
+    "ward": "Santaquin 10th Ward",
+    "stake": "Santaquin East Stake",
+    "leaderName": "Sophie Carter",
+    "leaderPhone": "360 433 8037",
+    "leaderEmail": "smhatch99@gmail.com",
+    "eventDateType": "single",
+    "dateStart": "2026-09-22",
+    "dateEnd": "2026-09-22"
+  },
+  {
+    "id": "evt_Sep22_2026_ym",
+    "eventName": "YM Shooting",
+    "eventDescription": "Shooting will include learning how to safely load and fire shotguns and .22 caliber guns. It will be at the Walls property.",
+    "ward": "Santaquin 10th Ward",
+    "stake": "Santaquin East Stake",
+    "leaderName": "Devin Orton",
+    "leaderPhone": "801 472 7840",
+    "leaderEmail": "ortondevin@gmail.com",
+    "eventDateType": "single",
+    "dateStart": "2026-09-22",
+    "dateEnd": "2026-09-22"
   }
 ]
