@@ -37,5 +37,31 @@
     "eventDateType": "single",
     "dateStart": "2026-09-22",
     "dateEnd": "2026-09-22"
+  },
+  {
+    "id": "evt_Oct09_2026_campout",
+    "eventName": "Goshen Canyon Campout",
+    "eventDescription": "Meet at the church at 5:30pm and leave at 6pm. Campout at Goshen Canyon (by the river). We're tying this campout's theme with the October FSY \"Cook off for a healthy body.\" Each quorum will pick their own Dutch-oven style dinner that the bishopric will judge and decide on a winner.",
+    "ward": "Santaquin 10th Ward",
+    "stake": "Santaquin East Stake",
+    "leaderName": "Bishop Ybarra",
+    "leaderPhone": "801 710 0786",
+    "leaderEmail": "dano@danoybarra.com",
+    "eventDateType": "multiple",
+    "dateStart": "2026-10-09",
+    "dateEnd": "2026-10-10"
+  },
+  {
+    "id": "evt_Oct23_2026_campout",
+    "eventName": "Abandoned House Campout",
+    "eventDescription": "Meet at the church at 5pm. Campout at the abandoned house in Spanish Fork Canyon. Boys will get the opportunity to sleep in the abandoned house if they want; tents are also more than fine. We will play games and watch a movie on the side of the house (most likely a Scooby-Doo or Harry Potter type movie). We will provide both dinner and breakfast.",
+    "ward": "Santaquin 10th Ward",
+    "stake": "Santaquin East Stake",
+    "leaderName": "Devin Orton",
+    "leaderPhone": "801 472 7840",
+    "leaderEmail": "ortondevin@gmail.com",
+    "eventDateType": "multiple",
+    "dateStart": "2026-10-23",
+    "dateEnd": "2026-10-24"
   }
 ]
