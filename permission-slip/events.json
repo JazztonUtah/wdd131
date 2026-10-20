@@ -39,17 +39,17 @@
     "dateEnd": "2026-09-22"
   },
   {
-    "id": "evt_Oct09_2026_campout",
-    "eventName": "Goshen Canyon Campout",
-    "eventDescription": "Meet at the church at 5:30pm and leave at 6pm. Campout at Goshen Canyon (by the river). We're tying this campout's theme with the October FSY \"Cook off for a healthy body.\" Each quorum will pick their own Dutch-oven style dinner that the bishopric will judge and decide on a winner.",
+    "id": "evt_Oct20_2026_waldo",
+    "eventName": "Where's Waldo at the Orem Mall",
+    "eventDescription": "Meet at the Blue Park at 6:30pm to drive to the Orem Mall to play Where's Waldo.",
     "ward": "Santaquin 10th Ward",
     "stake": "Santaquin East Stake",
-    "leaderName": "Bishop Ybarra",
-    "leaderPhone": "801 710 0786",
-    "leaderEmail": "dano@danoybarra.com",
-    "eventDateType": "multiple",
-    "dateStart": "2026-10-09",
-    "dateEnd": "2026-10-10"
+    "leaderName": "Kelsie Bennett",
+    "leaderPhone": "435 313 9098",
+    "leaderEmail": "jkelsie@msn.com",
+    "eventDateType": "single",
+    "dateStart": "2026-10-20",
+    "dateEnd": "2026-10-20"
   },
   {
     "id": "evt_Oct23_2026_campout",
