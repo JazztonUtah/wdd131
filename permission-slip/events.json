@@ -1,67 +1,15 @@
 [
   {
-    "id": "evt_Aug04_2026",
-    "eventName": "Combined Youth BBQ and Pool party",
-    "eventDescription": "Combined Youth BBQ and Pool party consists of eating BBQ food, swimming, and games at the pool.",
-    "ward": "Santaquin 10th Ward",
-    "stake": "Santaquin East Stake",
-    "leaderName": "Sister Richardson",
-    "leaderPhone": "801 851 0641",
-    "leaderEmail": "beccasue.rich@gmail.com",
-    "eventDateType": "single",
-    "dateStart": "2026-09-15",
-    "dateEnd": "2026-09-15"
-  },
-  {
-    "id": "evt_Sep22_2026_yw",
-    "eventName": "YW Archery",
-    "eventDescription": "Archery at the Batemans house will include safely learning to fire and retrieve bow and arrows. We will also be having Italian sodas.",
-    "ward": "Santaquin 10th Ward",
-    "stake": "Santaquin East Stake",
-    "leaderName": "Sophie Carter",
-    "leaderPhone": "360 433 8037",
-    "leaderEmail": "smhatch99@gmail.com",
-    "eventDateType": "single",
-    "dateStart": "2026-09-22",
-    "dateEnd": "2026-09-22"
-  },
-  {
-    "id": "evt_Sep22_2026_ym",
-    "eventName": "YM Shooting",
-    "eventDescription": "Shooting will include learning how to safely load and fire shotguns and .22 caliber guns. It will be at the Walls property.",
+    "id": "evt_Oct27_2026_atv",
+    "eventName": "Elberta Train Tunnel ATV Ride",
+    "eventDescription": "Meet at the church at 6pm. We will go out to Elberta load up ATVs to explore abandoned train tunnels and more. Please have youth bring helmets if they have them.",
     "ward": "Santaquin 10th Ward",
     "stake": "Santaquin East Stake",
     "leaderName": "Devin Orton",
     "leaderPhone": "801 472 7840",
     "leaderEmail": "ortondevin@gmail.com",
     "eventDateType": "single",
-    "dateStart": "2026-09-22",
-    "dateEnd": "2026-09-22"
-  },
-  {
-    "id": "evt_Oct20_2026_waldo",
-    "eventName": "Where's Waldo at the Orem Mall",
-    "eventDescription": "Meet at the Blue Park at 6:30pm to drive to the Orem Mall to play Where's Waldo.",
-    "ward": "Santaquin 10th Ward",
-    "stake": "Santaquin East Stake",
-    "leaderName": "Kelsie Bennett",
-    "leaderPhone": "435 313 9098",
-    "leaderEmail": "jkelsie@msn.com",
-    "eventDateType": "single",
-    "dateStart": "2026-10-20",
-    "dateEnd": "2026-10-20"
-  },
-  {
-    "id": "evt_Oct23_2026_campout",
-    "eventName": "Abandoned House Campout",
-    "eventDescription": "Meet at the church at 5pm. Campout at the abandoned house in Spanish Fork Canyon. Boys will get the opportunity to sleep in the abandoned house if they want; tents are also more than fine. We will play games and watch a movie on the side of the house (most likely a Scooby-Doo or Harry Potter type movie). We will provide both dinner and breakfast.",
-    "ward": "Santaquin 10th Ward",
-    "stake": "Santaquin East Stake",
-    "leaderName": "Devin Orton",
-    "leaderPhone": "801 472 7840",
-    "leaderEmail": "ortondevin@gmail.com",
-    "eventDateType": "multiple",
-    "dateStart": "2026-10-23",
-    "dateEnd": "2026-10-24"
+    "dateStart": "2026-10-27",
+    "dateEnd": "2026-10-27"
   }
 ]
