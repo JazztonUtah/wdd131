@@ -1,0 +1,602 @@
+:root {
+  --red: #d0122d;
+  --red-deep: #8f1022;
+  --red-dark: #5c0b16;
+  --blush: #ffe4e8;
+  --snow: #fff8f8;
+  --white: #ffffff;
+  --ink: #3d1218;
+  --muted: #7a3a44;
+  --shadow: 0 16px 40px rgba(143, 16, 34, 0.16);
+  --radius: 22px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  font-family: "Nunito", "Trebuchet MS", sans-serif;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at top left, #fff, transparent 40%),
+    linear-gradient(180deg, var(--snow), #fff);
+  line-height: 1.6;
+}
+
+img {
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+}
+
+.snow {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  z-index: 4;
+}
+
+.flake {
+  position: absolute;
+  top: -12px;
+  color: rgba(255, 255, 255, 0.95);
+  text-shadow: 0 0 6px rgba(208, 18, 45, 0.25);
+  animation-name: fall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(105vh) rotate(360deg);
+  }
+}
+
+.site-header,
+main,
+.site-footer {
+  position: relative;
+  z-index: 1;
+}
+
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.9rem 6vw;
+  background: rgba(255, 248, 248, 0.92);
+  border-bottom: 4px solid var(--red);
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  backdrop-filter: blur(8px);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  text-decoration: none;
+  font-family: "Baloo 2", "Trebuchet MS", sans-serif;
+  font-weight: 800;
+  font-size: 1.25rem;
+}
+
+.logo-badge {
+  display: grid;
+  place-items: center;
+  width: 2.4rem;
+  height: 2.4rem;
+  border-radius: 50%;
+  background: var(--red);
+  color: var(--white);
+  box-shadow: 0 0 0 4px var(--blush);
+}
+
+.site-nav {
+  display: flex;
+  gap: 1.4rem;
+}
+
+.site-nav a {
+  text-decoration: none;
+  font-weight: 800;
+  color: var(--red-deep);
+}
+
+.site-nav a:hover,
+.site-nav a:focus-visible {
+  color: var(--red);
+}
+
+.menu-toggle {
+  display: none;
+  border: 2px solid var(--red);
+  background: var(--white);
+  color: var(--red-deep);
+  font: inherit;
+  font-weight: 800;
+  border-radius: 999px;
+  padding: 0.35rem 0.9rem;
+  cursor: pointer;
+}
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  color: var(--white);
+  background:
+    radial-gradient(circle at 15% 20%, rgba(255, 255, 255, 0.18), transparent 28%),
+    linear-gradient(160deg, var(--red) 0%, var(--red-deep) 70%, var(--red-dark) 100%);
+  padding: 4.5rem 6vw 5rem;
+}
+
+.hero-stripe {
+  position: absolute;
+  right: -8vw;
+  top: -20%;
+  width: 28vw;
+  height: 160%;
+  background: repeating-linear-gradient(
+    135deg,
+    #fff 0 18px,
+    var(--red) 18px 36px
+  );
+  transform: rotate(8deg);
+  opacity: 0.18;
+}
+
+.hero-inner {
+  max-width: 760px;
+  position: relative;
+}
+
+.eyebrow {
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-size: 0.78rem;
+  margin-bottom: 0.6rem;
+}
+
+.eyebrow-red {
+  color: var(--red);
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Baloo 2", "Trebuchet MS", sans-serif;
+  line-height: 1.05;
+}
+
+h1 {
+  font-size: clamp(2.7rem, 5.6vw, 4.6rem);
+  font-weight: 800;
+  margin-bottom: 0.35rem;
+}
+
+.hero-kicker {
+  font-family: "Baloo 2", "Trebuchet MS", sans-serif;
+  font-size: clamp(1.4rem, 3vw, 2.1rem);
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.message {
+  font-size: 1.35rem;
+  font-weight: 800;
+  max-width: 36rem;
+  margin-bottom: 0.8rem;
+}
+
+.lede {
+  font-size: 1.2rem;
+  max-width: 38rem;
+  margin-bottom: 1.8rem;
+}
+
+.countdown {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(70px, 110px));
+  gap: 0.8rem;
+  margin-bottom: 0.6rem;
+}
+
+.count-card {
+  background: var(--white);
+  color: var(--red-deep);
+  border-radius: 18px;
+  text-align: center;
+  padding: 0.8rem 0.4rem 0.6rem;
+  box-shadow: var(--shadow);
+}
+
+.count-card span {
+  display: block;
+  font-family: "Baloo 2", sans-serif;
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  font-weight: 800;
+  line-height: 1;
+}
+
+.count-card small {
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-size: 0.68rem;
+}
+
+.countdown-label {
+  font-weight: 700;
+  margin-bottom: 1.6rem;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid transparent;
+  border-radius: 999px;
+  padding: 0.75rem 1.3rem;
+  font: inherit;
+  font-weight: 800;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.btn:hover,
+.btn:focus-visible {
+  transform: translateY(-2px);
+}
+
+.btn-white {
+  background: var(--white);
+  color: var(--red-deep);
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--white);
+  border-color: rgba(255, 255, 255, 0.8);
+}
+
+.btn-red {
+  background: var(--red);
+  color: var(--white);
+  border-color: var(--red);
+  width: 100%;
+}
+
+.btn-red:hover,
+.btn-red:focus-visible {
+  background: var(--red-deep);
+}
+
+.how,
+.calendar-section,
+.join {
+  padding: 4.5rem 6vw;
+}
+
+.section-heading {
+  max-width: 640px;
+  margin-bottom: 2rem;
+}
+
+.section-heading h2,
+.join h2 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin-bottom: 0.4rem;
+}
+
+.steps {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.2rem;
+}
+
+.steps li {
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 1.4rem;
+  box-shadow: var(--shadow);
+  border-top: 6px solid var(--red);
+}
+
+.step-num {
+  display: grid;
+  place-items: center;
+  width: 2.4rem;
+  height: 2.4rem;
+  border-radius: 50%;
+  background: var(--blush);
+  color: var(--red-deep);
+  font-family: "Baloo 2", sans-serif;
+  font-weight: 800;
+  margin-bottom: 0.6rem;
+}
+
+.progress {
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.week + .week {
+  margin-top: 2.6rem;
+}
+
+.week-heading {
+  margin-bottom: 0.9rem;
+}
+
+.week-heading h3 {
+  font-size: clamp(1.7rem, 3vw, 2.3rem);
+}
+
+.calendar {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1rem;
+}
+
+.door {
+  min-height: 180px;
+  border: none;
+  border-radius: 20px;
+  background: var(--white);
+  color: var(--red-deep);
+  box-shadow: var(--shadow);
+  cursor: pointer;
+  font: inherit;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 1rem 0.85rem;
+  text-align: center;
+  transition: transform 0.15s ease, background 0.15s ease, color 0.15s ease;
+}
+
+.door-date,
+.door-status {
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.door strong {
+  font-family: "Baloo 2", sans-serif;
+  font-size: 1.2rem;
+  line-height: 1.15;
+}
+
+.door-text {
+  font-size: 0.92rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.door:hover,
+.door:focus-visible {
+  transform: translateY(-4px) rotate(-1.5deg);
+  background: var(--blush);
+}
+
+.door.open {
+  background: var(--red);
+  color: var(--white);
+}
+
+.door.today {
+  outline: 3px dashed var(--red);
+  outline-offset: 3px;
+}
+
+.join-card {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 2rem;
+  background: var(--white);
+  border-radius: 28px;
+  padding: 2rem;
+  box-shadow: var(--shadow);
+  border: 3px solid var(--blush);
+}
+
+form {
+  display: grid;
+  gap: 0.35rem;
+}
+
+label {
+  font-weight: 800;
+  margin-top: 0.4rem;
+}
+
+input {
+  font: inherit;
+  padding: 0.75rem 0.9rem;
+  border-radius: 12px;
+  border: 2px solid var(--blush);
+  background: var(--snow);
+}
+
+input:focus {
+  outline: 3px solid rgba(208, 18, 45, 0.25);
+  border-color: var(--red);
+}
+
+.form-note {
+  min-height: 1.4rem;
+  font-weight: 800;
+  color: var(--red-deep);
+}
+
+.site-footer {
+  text-align: center;
+  padding: 2rem 1rem 2.5rem;
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.fine {
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.day-dialog {
+  border: none;
+  border-radius: 28px;
+  padding: 2rem 1.6rem 1.6rem;
+  max-width: 420px;
+  width: calc(100% - 2rem);
+  color: var(--ink);
+  box-shadow: var(--shadow);
+}
+
+.day-dialog::backdrop {
+  background: rgba(92, 11, 22, 0.55);
+}
+
+.dialog-kicker {
+  color: var(--red);
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 0.78rem;
+}
+
+.day-dialog h3 {
+  font-size: 2.2rem;
+  margin: 0.2rem 0 0.6rem;
+}
+
+.dialog-close {
+  position: absolute;
+  top: 0.7rem;
+  right: 0.8rem;
+  border: none;
+  background: var(--blush);
+  color: var(--red-deep);
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  font-size: 1.3rem;
+  cursor: pointer;
+}
+
+.day-dialog .btn {
+  margin-top: 1.2rem;
+}
+
+.btn-undo {
+  width: 100%;
+  background: transparent;
+  color: var(--red-deep);
+  border-color: var(--blush);
+}
+
+.btn-undo[hidden] {
+  display: none;
+}
+
+.btn-undo:hover,
+.btn-undo:focus-visible {
+  background: var(--blush);
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+  outline: 3px solid var(--red);
+  outline-offset: 3px;
+}
+
+@media (max-width: 800px) {
+  .menu-toggle {
+    display: inline-flex;
+  }
+
+  .site-nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    gap: 0;
+    background: var(--white);
+    border-bottom: 4px solid var(--red);
+    padding: 0.4rem 6vw 0.8rem;
+  }
+
+  .site-nav.open {
+    display: flex;
+  }
+
+  .site-nav a {
+    padding: 0.7rem 0;
+  }
+
+  .steps,
+  .join-card,
+  .countdown {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .steps {
+    grid-template-columns: 1fr;
+  }
+
+  .calendar {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
+  .countdown,
+  .join-card {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .join-card,
+  .calendar {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .flake,
+  .btn,
+  .door {
+    animation: none;
+    transition: none;
+  }
+}
