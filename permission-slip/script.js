@@ -512,6 +512,21 @@ async function sharePdfByText(blob, filename, data) {
     if (err.name === "AbortError") {
       return "cancelled";
     }
+
+    // Desktop browsers and some phones deny Web Share for files.
+    // Fall back to a normal download instead of showing the raw permission error.
+    const denied =
+      err.name === "NotAllowedError" ||
+      /not allowed by the user agent/i.test(err.message || "");
+
+    downloadPdfBlob(blob, filename);
+
+    if (denied) {
+      throw new Error(
+        "Sharing isn’t available in this browser. The PDF was downloaded so you can attach it in Messages yourself, or choose Download PDF."
+      );
+    }
+
     throw err;
   }
 
