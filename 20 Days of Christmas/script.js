@@ -230,28 +230,29 @@ function makeSnow() {
   }
 }
 
-function playJingle() {
-  const AudioContext = window.AudioContext || window.webkitAudioContext;
-  if (!AudioContext) return;
-  const audio = new AudioContext();
-  const notes = [659, 659, 659, 659, 659, 659, 659, 784, 523, 587, 659];
-  notes.forEach((freq, index) => {
-    const osc = audio.createOscillator();
-    const gain = audio.createGain();
-    osc.type = "triangle";
-    osc.frequency.value = freq;
-    osc.connect(gain);
-    gain.connect(audio.destination);
-    const start = audio.currentTime + index * 0.22;
-    gain.gain.setValueAtTime(0.0001, start);
-    gain.gain.exponentialRampToValueAtTime(0.18, start + 0.02);
-    gain.gain.exponentialRampToValueAtTime(0.0001, start + 0.2);
-    osc.start(start);
-    osc.stop(start + 0.21);
-  });
+const messageDialog = document.querySelector("#message-dialog");
+const messageVideo = document.querySelector("#message-video");
+const messageClose = document.querySelector("#message-close");
+const MESSAGE_SRC = "https://www.youtube.com/embed/RuibXRG_pfc?autoplay=1&rel=0";
+
+function closeMessage() {
+  messageDialog.close();
 }
 
-document.querySelector("#jingle-btn").addEventListener("click", playJingle);
+document.querySelector("#message-btn").addEventListener("click", () => {
+  messageVideo.src = MESSAGE_SRC;
+  messageDialog.showModal();
+});
+
+messageClose.addEventListener("click", closeMessage);
+
+messageDialog.addEventListener("close", () => {
+  messageVideo.src = "";
+});
+
+messageDialog.addEventListener("click", (event) => {
+  if (event.target === messageDialog) closeMessage();
+});
 
 const menuToggle = document.querySelector("#menu-toggle");
 const nav = document.querySelector("#site-nav");

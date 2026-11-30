@@ -99,12 +99,27 @@ main {
 .logo-badge {
   display: grid;
   place-items: center;
+  flex: 0 0 auto;
   width: 2.4rem;
   height: 2.4rem;
   border-radius: 50%;
   background: var(--red);
   color: var(--white);
   box-shadow: 0 0 0 4px var(--blush);
+}
+
+.logo-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 0.45rem;
+  line-height: 1.15;
+}
+
+.logo-divider,
+.logo-ward {
+  color: inherit;
+  font-weight: inherit;
 }
 
 .site-nav {
@@ -224,6 +239,15 @@ h1 {
   font-size: clamp(2.7rem, 5.6vw, 4.6rem);
   font-weight: 800;
   margin-bottom: 0.35rem;
+}
+
+.youth-hero .hero-inner {
+  max-width: 100%;
+}
+
+.youth-hero h1 {
+  white-space: nowrap;
+  font-size: clamp(1.35rem, 4.15vw, 4.6rem);
 }
 
 .hero-kicker {
@@ -505,6 +529,56 @@ input:focus {
   font-weight: 600;
 }
 
+.day-dialog,
+.message-dialog {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  right: auto;
+  bottom: auto;
+  transform: translate(-50%, -50%);
+  margin: 0;
+  max-height: calc(100vh - 2rem);
+  overflow: auto;
+}
+
+.message-dialog {
+  border: none;
+  border-radius: 28px;
+  padding: 2.2rem 1.2rem 1.2rem;
+  max-width: 760px;
+  width: calc(100% - 2rem);
+  color: var(--ink);
+  box-shadow: var(--shadow);
+}
+
+.message-dialog::backdrop {
+  background: rgba(92, 11, 22, 0.55);
+}
+
+.message-dialog h3 {
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  margin: 0.15rem 0 0.9rem;
+  padding-right: 2rem;
+}
+
+.video-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #1b1214;
+}
+
+.video-frame iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
 .day-dialog {
   border: none;
   border-radius: 28px;
@@ -566,6 +640,28 @@ input:focus {
   background: var(--blush);
 }
 
+.continue-card {
+  margin-top: 2rem;
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 1.6rem 1.5rem;
+  box-shadow: var(--shadow);
+  border-top: 6px solid var(--red);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.continue-card h3 {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+}
+
+.continue-card .btn {
+  width: auto;
+}
+
 button:focus-visible,
 a:focus-visible,
 input:focus-visible {
@@ -574,6 +670,14 @@ input:focus-visible {
 }
 
 @media (max-width: 800px) {
+  .youth-page .logo-divider {
+    display: none;
+  }
+
+  .logo {
+    font-size: 1.05rem;
+  }
+
   .menu-toggle {
     display: inline-flex;
   }

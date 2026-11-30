@@ -23,7 +23,11 @@
     <header class="site-header">
       <a class="logo" href="#top">
         <span class="logo-badge" aria-hidden="true">20</span>
-        <span>Light the World</span>
+        <span class="logo-title">
+          Light the World
+          <span class="logo-divider" aria-hidden="true">|</span>
+          <span class="logo-ward">Santaquin 10th Ward</span>
+        </span>
       </a>
       <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="site-nav">
         Menu
@@ -32,6 +36,7 @@
         <a href="#how">How it works</a>
         <a href="#calendar">The 20 ways</a>
         <a href="#join">Join in</a>
+        <a href="Youth/index.html">Youth</a>
       </nav>
     </header>
 
@@ -76,7 +81,9 @@
         <p class="countdown-label" id="countdown-label">Until the first invitation</p>
         <div class="hero-actions">
           <a class="btn btn-white" href="#calendar">See the 20 ways</a>
-          <button class="btn btn-ghost" id="jingle-btn" type="button">Play a jingle</button>
+          <button class="btn btn-ghost" id="message-btn" type="button" aria-haspopup="dialog">
+            First Presidency Message
+          </button>
         </div>
       </section>
 
@@ -139,6 +146,20 @@
       <p>Light the World · 20 Ways Over 20 Days</p>
       <p class="fine">Finished days stay on this browser only.</p>
     </footer>
+
+    <dialog class="message-dialog" id="message-dialog" aria-labelledby="message-title">
+      <button class="dialog-close" id="message-close" type="button" aria-label="Close">×</button>
+      <p class="dialog-kicker">First Presidency</p>
+      <h3 id="message-title">A Christmas message</h3>
+      <div class="video-frame">
+        <iframe
+          id="message-video"
+          title="First Presidency Christmas message"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen
+        ></iframe>
+      </div>
+    </dialog>
 
     <dialog class="day-dialog" id="day-dialog">
       <button class="dialog-close" id="dialog-close" type="button" aria-label="Close">×</button>

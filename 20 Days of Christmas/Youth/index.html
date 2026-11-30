@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Youth Light the World · December 1 – December 25</title>
+    <meta
+      name="description"
+      content="Youth Light the World starts December 1 with five invitations, then continues with your family through Christmas."
+    />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎄</text></svg>" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body class="youth-page">
+    <div class="snow" id="snow" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="logo" href="#top">
+        <span class="logo-badge" aria-hidden="true">5</span>
+        <span class="logo-title">
+          Youth Light the World
+          <span class="logo-divider" aria-hidden="true">|</span>
+          <span class="logo-ward">Santaquin 10th Ward</span>
+        </span>
+      </a>
+      <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="site-nav">
+        Menu
+      </button>
+      <nav id="site-nav" class="site-nav">
+        <a href="#how">How it works</a>
+        <a href="#calendar">The 5 ways</a>
+        <a href="#join">Join in</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero youth-hero">
+        <img
+          class="hero-photo"
+          src="../mary_joseph_baby_jesus_dewey.jpeg"
+          alt="Mary and Joseph with the baby Jesus lying in a manger"
+        />
+        <div class="hero-scrim" aria-hidden="true"></div>
+        <div class="hero-inner">
+          <p class="eyebrow">December 1 – December 25</p>
+          <h1>Youth Light the World</h1>
+          <p class="hero-kicker">5 ways to begin</p>
+          <p class="message">
+            “This Christmas, let’s celebrate Christ by becoming a little more like Him every day.”
+          </p>
+        </div>
+      </section>
+
+      <section class="countdown-band">
+        <div class="hero-stripe" aria-hidden="true"></div>
+        <div class="countdown" id="countdown" aria-live="polite">
+          <div class="count-card">
+            <span id="count-days">--</span>
+            <small>Days</small>
+          </div>
+          <div class="count-card">
+            <span id="count-hours">--</span>
+            <small>Hours</small>
+          </div>
+          <div class="count-card">
+            <span id="count-minutes">--</span>
+            <small>Minutes</small>
+          </div>
+          <div class="count-card">
+            <span id="count-seconds">--</span>
+            <small>Seconds</small>
+          </div>
+        </div>
+        <p class="countdown-label" id="countdown-label">Until the first invitation</p>
+        <div class="hero-actions">
+          <a class="btn btn-white" href="#calendar">See the 5 ways</a>
+          <button class="btn btn-ghost" id="message-btn" type="button" aria-haspopup="dialog">
+            First Presidency Message
+          </button>
+        </div>
+      </section>
+
+      <section class="how" id="how">
+        <div class="section-heading">
+          <p class="eyebrow eyebrow-red">For the youth</p>
+          <h2>A card, then a daily invitation.</h2>
+        </div>
+        <ol class="steps">
+          <li>
+            <span class="step-num">1</span>
+            <h3>Join the youth activity</h3>
+            <p>On December 1st, join the combined youth activity to learn about ways you can start to light the world.</p>
+          </li>
+          <li>
+            <span class="step-num">2</span>
+            <h3>Do it yourself</h3>
+            <p>Each invitation takes 15–30 minutes and can be done on your own.</p>
+          </li>
+          <li>
+            <span class="step-num">3</span>
+            <h3>Mark the day</h3>
+            <p>Finished days stay marked on this device, a little more like Him each day.</p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="calendar-section" id="calendar">
+        <div class="section-heading">
+          <p class="eyebrow eyebrow-red">The first 5 ways</p>
+          <h2>One invitation a day</h2>
+          <p id="progress" class="progress">You have finished 0 of 5 ways.</p>
+        </div>
+        <div id="door-grid"></div>
+        <div class="continue-card">
+          <div>
+            <p class="eyebrow eyebrow-red">December 6 – December 25</p>
+            <h3>Then keep going with your family.</h3>
+          </div>
+          <a class="btn btn-red" href="../index.html">Continue with your family</a>
+        </div>
+      </section>
+
+      <section class="join" id="join">
+        <div class="join-card">
+          <div>
+            <p class="eyebrow">Save your place</p>
+            <h2>Start on December 1</h2>
+            <p>
+              Leave a name and this card will remember you on this browser.
+              No inbox required.
+            </p>
+          </div>
+          <form id="join-form" novalidate>
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required placeholder="Alex" />
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required placeholder="alex@northpole.test" />
+            <button class="btn btn-red" type="submit">Count me in</button>
+            <p class="form-note" id="form-note" role="status"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Youth Light the World · December 1 – December 25</p>
+      <p class="fine">Finished days stay on this browser only.</p>
+    </footer>
+
+    <dialog class="message-dialog" id="message-dialog" aria-labelledby="message-title">
+      <button class="dialog-close" id="message-close" type="button" aria-label="Close">×</button>
+      <p class="dialog-kicker">First Presidency</p>
+      <h3 id="message-title">A Christmas message</h3>
+      <div class="video-frame">
+        <iframe
+          id="message-video"
+          title="First Presidency Christmas message"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen
+        ></iframe>
+      </div>
+    </dialog>
+
+    <dialog class="day-dialog" id="day-dialog">
+      <button class="dialog-close" id="dialog-close" type="button" aria-label="Close">×</button>
+      <p class="dialog-kicker" id="dialog-kicker">Day 1</p>
+      <h3 id="dialog-title">Title</h3>
+      <p id="dialog-text">Details</p>
+      <button class="btn btn-red" id="dialog-done" type="button">I did this today</button>
+      <button class="btn btn-undo" id="dialog-undo" type="button" hidden>Unmark this day</button>
+    </dialog>
+
+    <script src="script.js"></script>
+  </body>
+</html>
