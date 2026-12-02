@@ -1,4 +1,8 @@
-// Room data - Add your images and info here
+// Room data - Add your images and info here.
+// Class and teacher assignments load from the Room Assignments sheet.
+// Previous assignment values are commented out so they can be restored.
+const ROOM_SHEET_URL = 'https://docs.google.com/spreadsheets/d/13y7C3KeQevyNWuaGASfHzkbvlnuL7Do5vCd-zf70F9A/gviz/tq?tqx=out:json';
+
 const roomData = {
     'chapel': {
         name: 'Chapel',
@@ -29,16 +33,16 @@ const roomData = {
         image: 'images/2ndNursery.jpeg',
         youthAdult: '12 adults',
         primaryKids: '14 kids',
-        classes: 'Adult SS & YW',
-        teachers: 'Brother Coleman, YW Leaders'
+        // classes: 'Adult SS & YW',
+        // teachers: 'Brother Coleman, YW Leaders'
     },
     'room-108': {
         name: 'Room 108',
         image: 'images/2ndNursery.jpeg',
         youthAdult: '12 adults',
         primaryKids: '14 kids',
-        classes: 'Adult SS & YW',
-        teachers: 'Brother Coleman, YW Leaders'
+        // classes: 'Adult SS & YW',
+        // teachers: 'Brother Coleman, YW Leaders'
     },
     'bathroom': {
         name: 'Bathroom',
@@ -77,24 +81,24 @@ const roomData = {
         image: 'images/RS.jpeg',
         youthAdult: '50 adults',
         primaryKids: '60 kids',
-        classes: 'Relief Society & Adult SS',
-        teachers: 'Aubrey Haws & Michelle Ybarra, Eric Burton & John Coleman'
+        // classes: 'Relief Society & Adult SS',
+        // teachers: 'Aubrey Haws & Michelle Ybarra, Eric Burton & John Coleman'
     },
     'primary-room': {
         name: 'Primary Room',
         image: 'images/primary.jpeg',
         youthAdult: '50 adults',
         primaryKids: '60 kids',
-        classes: 'Primary',
-        teachers: 'Primary Presidency & Music Leaders'
+        // classes: 'Primary',
+        // teachers: 'Primary Presidency & Music Leaders'
     },
     'bishop-nw': {
         name: 'Bishop Office (Our Ward)',
         image: 'images/ourbishop.jpeg',
         youthAdult: '10 Adults',
         primaryKids: '12 Kids',
-        classes: 'Priests',
-        teachers: 'Priest Quorum Leaders'
+        // classes: 'Priests',
+        // teachers: 'Priest Quorum Leaders'
     },
     'clerk-nw': {
         name: 'Clerk Office (Our Ward)',
@@ -125,24 +129,24 @@ const roomData = {
         image: 'images/101.jpeg',
         youthAdult: '10 adults',
         primaryKids: '12 kids',
-        classes: 'CTR 4 & Valiant 8',
-        teachers: 'Sister Sponseller & Stevens, Brother Lundell & Muhlestein'
+        // classes: 'CTR 4 & Valiant 8',
+        // teachers: 'Sister Sponseller & Stevens, Brother Lundell & Muhlestein'
     },
     'room-102': {
         name: 'Room 101',
         image: 'images/102.jpeg',
         youthAdult: '6 adults',
         primaryKids: '8 kids',
-        classes: 'Smaller Primary Class',
-        teachers: ''
+        // classes: 'Smaller Primary Class',
+        // teachers: ''
     },
     'room-103': {
         name: 'Room 103',
         image: 'images/103.jpeg',
         youthAdult: '10 adults',
         primaryKids: '12 kids',
-        classes: 'CTR 6 & Valiant 9',
-        teachers: 'Brother & Sister Dowland, Brother Carter & Baker'
+        // classes: 'CTR 6 & Valiant 9',
+        // teachers: 'Brother & Sister Dowland, Brother Carter & Baker'
     },
     'bathroom-north': {
         name: 'Bathroom',
@@ -189,24 +193,24 @@ const roomData = {
         image: 'images/104.jpeg',
         youthAdult: '14 adults',
         primaryKids: '16 kids',
-        classes: 'Course 11 SS, Elders Quorum',
-        teachers: 'Campbells, Chad Staleli & Jared Hawkins'
+        // classes: 'Course 11 SS, Elders Quorum',
+        // teachers: 'Campbells, Chad Staleli & Jared Hawkins'
     },
     'room-105': {
         name: 'Room 105',
         image: 'images/105.jpeg',
         youthAdult: '14 adults',
         primaryKids: '16 kids',
-        classes: 'Course 12 SS, Elders Quorum',
-        teachers: 'Deans, Chad Staleli & Jared Hawkins'
+        // classes: 'Course 12 SS, Elders Quorum',
+        // teachers: 'Deans, Chad Staleli & Jared Hawkins'
     },
     'room-106': {
         name: 'Room 106',
         image: 'images/106.jpeg',
         youthAdult: '14 adults',
         primaryKids: '16 kids',
-        classes: 'Course 13 SS, Elders Quorum',
-        teachers: 'NEW CALLING, Chad Staleli & Jared Hawkins'
+        // classes: 'Course 13 SS, Elders Quorum',
+        // teachers: 'NEW CALLING, Chad Staleli & Jared Hawkins'
     },
     'mothers': {
         name: "Mother's Room",
@@ -229,40 +233,40 @@ const roomData = {
         image: 'images/115.jpeg',
         youthAdult: '10 adults',
         primaryKids: '12 kids',
-        classes: 'Deacons Quorum, Course 14/15 SS',
-        teachers: 'Deacons Quorum Leaders, Franks'
+        // classes: 'Deacons Quorum, Course 14/15 SS',
+        // teachers: 'Deacons Quorum Leaders, Franks'
     },
     'room-114': {
         name: 'Room 114',
         image: 'images/114.jpeg',
         youthAdult: '10 adults',
         primaryKids: '12 kids',
-        classes: 'Teachers Quorum, Course 14/15 SS',
-        teachers: 'Teachers Quorum Leaders, Franks'
+        // classes: 'Teachers Quorum, Course 14/15 SS',
+        // teachers: 'Teachers Quorum Leaders, Franks'
     },
     'room-113': {
         name: 'Room 113',
         image: 'images/113.jpeg',
         youthAdult: '10 adults',
         primaryKids: '12 kids',
-        classes: 'CTR 5B & Valiant 10',
-        teachers: 'Brother and Sister Riding, Brother and Sister Bradley'
+        // classes: 'CTR 5B & Valiant 10',
+        // teachers: 'Brother and Sister Riding, Brother and Sister Bradley'
     },
     'room-112': {
         name: 'Room 112',
         image: 'images/112.jpeg',
         youthAdult: '10 adults',
         primaryKids: '12 kids',
-        classes: 'CTR 5A & CTR7',
-        teachers: 'Sister Capell & Dennis, Brother Richarson & Reimschussel & Lovell'
+        // classes: 'CTR 5A & CTR7',
+        // teachers: 'Sister Capell & Dennis, Brother Richarson & Reimschussel & Lovell'
     },
     'nursery': {
         name: 'Nursery',
         image: 'images/nursery.jpeg',
         youthAdult: 'N/A',
         primaryKids: '20 kids',
-        classes: 'Nursery',
-        teachers: 'Sister Chavez, Davis, Gossett & Manasco',
+        // classes: 'Nursery',
+        // teachers: 'Sister Chavez, Davis, Gossett & Manasco',
         note: '111 & 110 are the same room and can be split.'
     },
     'room-109': {
@@ -270,8 +274,8 @@ const roomData = {
         image: 'images/109.jpeg',
         youthAdult: '6 adults',
         primaryKids: '8 kids',
-        classes: 'Sunbeams',
-        teachers: 'Brother and Sister Revecco'
+        // classes: 'Sunbeams',
+        // teachers: 'Brother and Sister Revecco'
     },
     'bishop-sw': {
         name: 'Bishop Office',
@@ -294,8 +298,8 @@ const roomData = {
         image: 'images/116.jpeg',
         youthAdult: '18 Adults',
         primaryKids: '20 kids',
-        classes: 'YM Opening Exercises, Course 16/17 SS',
-        teachers: 'Hughes',
+        // classes: 'YM Opening Exercises, Course 16/17 SS',
+        // teachers: 'Hughes',
         note: 'are the same room and cannot be split.'
     },
     'room-116': {
@@ -315,6 +319,123 @@ const roomData = {
         teachers: ''
     }
 };
+
+let activeRoomId = null;
+
+function sheetCell(cell) {
+    if (!cell || cell.v == null) return '';
+    return String(cell.v).trim();
+}
+
+function loadRoomSheet() {
+    return new Promise((resolve, reject) => {
+        const script = document.createElement('script');
+        const timeoutId = setTimeout(() => {
+            cleanup();
+            reject(new Error('Timed out loading room assignments'));
+        }, 12000);
+
+        function cleanup() {
+            clearTimeout(timeoutId);
+            script.remove();
+        }
+
+        window.google = window.google || {};
+        window.google.visualization = window.google.visualization || {};
+        window.google.visualization.Query = window.google.visualization.Query || {};
+        window.google.visualization.Query.setResponse = (response) => {
+            cleanup();
+            if (!response || response.status !== 'ok' || !response.table) {
+                reject(new Error('Room sheet did not load'));
+                return;
+            }
+            resolve(response.table);
+        };
+
+        script.onerror = () => {
+            cleanup();
+            reject(new Error('Room sheet did not load'));
+        };
+        script.src = ROOM_SHEET_URL;
+        document.head.appendChild(script);
+    });
+}
+
+function applyAssignment(room, assignment) {
+    room.ssPrimaryClass = assignment.ssPrimaryClass;
+    room.orgClass = assignment.orgClass;
+    room.ssPrimaryTeachers = assignment.ssPrimaryTeachers;
+    room.orgTeachers = assignment.orgTeachers;
+    room.classes = [assignment.ssPrimaryClass, assignment.orgClass].filter(Boolean).join(' & ');
+    room.teachers = [assignment.ssPrimaryTeachers, assignment.orgTeachers].filter(Boolean).join(', ');
+}
+
+function classesDisplay(room) {
+    if (room.ssPrimaryClass || room.orgClass) {
+        return [room.ssPrimaryClass, room.orgClass].filter(Boolean).join('\n');
+    }
+    return room.classes || 'N/A';
+}
+
+function teachersDisplay(room) {
+    if (room.ssPrimaryTeachers || room.orgTeachers) {
+        return [room.ssPrimaryTeachers, room.orgTeachers].filter(Boolean).join('\n');
+    }
+    return room.teachers || 'N/A';
+}
+
+function parseSheetTable(table) {
+    const assignments = [];
+    (table.rows || []).forEach((row) => {
+        const cells = row.c || [];
+        const roomName = sheetCell(cells[0]);
+        if (!roomName || roomName.toLowerCase() === 'room') return;
+        assignments.push({
+            roomName,
+            ssPrimaryClass: sheetCell(cells[1]),
+            orgClass: sheetCell(cells[2]),
+            ssPrimaryTeachers: sheetCell(cells[3]),
+            orgTeachers: sheetCell(cells[4])
+        });
+    });
+    return assignments;
+}
+
+function applySheetAssignments(assignments) {
+    const roomsByName = {};
+    Object.entries(roomData).forEach(([, room]) => {
+        roomsByName[(room.name || '').trim().toLowerCase()] = room;
+    });
+
+    const bySheetName = {};
+    assignments.forEach((assignment) => {
+        const key = assignment.roomName.trim().toLowerCase();
+        bySheetName[key] = assignment;
+        if (roomsByName[key]) {
+            applyAssignment(roomsByName[key], assignment);
+        }
+    });
+
+    // Rooms 116 and 117 are one classroom with two doors. The combined
+    // floor-plan room uses that same assignment.
+    const doorAssignment = bySheetName['room 116'] || bySheetName['room 117'];
+    if (roomData['old-hp-room'] && doorAssignment) {
+        applyAssignment(roomData['old-hp-room'], doorAssignment);
+    }
+}
+
+function currentTableFilter() {
+    const active = document.querySelector('.filter-btn.active');
+    return active ? active.getAttribute('data-filter') : 'all';
+}
+
+function refreshRoomViews() {
+    calculateRoomTotals();
+    generateTableView(currentTableFilter());
+    if (activeRoomId && modal.classList.contains('active') && roomData[activeRoomId]) {
+        openModal(roomData[activeRoomId]);
+    }
+}
 
 // DOM Elements
 const modal = document.getElementById('roomModal');
@@ -341,22 +462,17 @@ document.addEventListener('DOMContentLoaded', () => {
         room.addEventListener('click', (e) => {
             const roomId = e.target.dataset.room;
             if (roomId && roomData[roomId]) {
+                activeRoomId = roomId;
                 openModal(roomData[roomId]);
             }
         });
     });
-    
-    // Calculate and display room totals
-    calculateRoomTotals();
     
     // Setup category click handlers
     setupCategoryClicks();
     
     // Setup view toggle
     setupViewToggle();
-    
-    // Generate table view
-    generateTableView();
     
     // Setup table filters
     setupTableFilters();
@@ -366,6 +482,17 @@ document.addEventListener('DOMContentLoaded', () => {
     
     // Setup PDF download button
     setupPdfDownload();
+
+    loadRoomSheet()
+        .then((table) => {
+            applySheetAssignments(parseSheetTable(table));
+        })
+        .catch((error) => {
+            console.error(error);
+        })
+        .finally(() => {
+            refreshRoomViews();
+        });
 });
 
 // Check if device is mobile
@@ -404,8 +531,8 @@ function openModal(data) {
     // Set room info
     modalYouthAdult.textContent = data.youthAdult || 'Not specified';
     modalPrimaryKids.textContent = data.primaryKids || 'Not specified';
-    modalClasses.textContent = data.classes || 'Not specified';
-    modalTeachers.textContent = data.teachers || 'Not specified';
+    modalClasses.textContent = classesDisplay(data);
+    modalTeachers.textContent = teachersDisplay(data);
     
     // On mobile, reset zoom before opening modal
     if (isMobile()) {
@@ -690,13 +817,13 @@ function generateTableView(filter = 'all') {
         // Classes
         const classesCell = document.createElement('td');
         classesCell.setAttribute('data-label', 'Classes');
-        classesCell.textContent = room.classes || 'N/A';
+        classesCell.textContent = classesDisplay(room);
         row.appendChild(classesCell);
         
         // Teachers
         const teachersCell = document.createElement('td');
         teachersCell.setAttribute('data-label', 'Teachers');
-        teachersCell.textContent = room.teachers || 'N/A';
+        teachersCell.textContent = teachersDisplay(room);
         row.appendChild(teachersCell);
         
         // Youth/Adults

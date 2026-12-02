@@ -512,6 +512,7 @@ main {
 
 .info-row span {
     color: var(--text-light);
+    white-space: pre-line;
 }
 
 @media (max-width: 600px) {
@@ -684,6 +685,7 @@ footer {
     padding: 1rem;
     color: var(--text-dark);
     font-size: 0.85rem;
+    white-space: pre-line;
 }
 
 .table-note {
